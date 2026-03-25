@@ -1,53 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Estilos -->
     <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- Favicon -->
     <link rel="shortcut icon" href="./assets/img/favicon.png" type="image/x-icon">
+
     <title>Demo Colisión 2D</title>
 </head>
 <body>
 
-    <header>
+    <header class="header">
         <h1>Demo Colisión 2D</h1>
-        <p class="subtitle">Simulación de círculos con canvas y JavaScript</p>
+        <p class="subtitle">Simulación de físicas con Canvas</p>
     </header>
 
-    <main>
+    <main class="container">
 
-        <section class="demo-block">
-            <div class="demo-label">
-                <span class="tag">A</span>
-                <h2>Círculos rebotando en bordes</h2>
+        <section class="card">
+            <div class="card-header">
+                <span class="badge">A</span>
+                <h2>Rebote en bordes</h2>
             </div>
-            <div class="canvas-wrapper">
-                <canvas id="canvasA"></canvas>
-            </div>
+            <canvas id="canvasA"></canvas>
         </section>
 
-        <section class="demo-block">
-            <div class="demo-label">
-                <span class="tag">B</span>
-                <h2>Círculos azules que se vuelven rojos al colisionar</h2>
+        <section class="card">
+            <div class="card-header">
+                <span class="badge">B</span>
+                <h2>Colisión (cambio de color)</h2>
             </div>
-            <div class="canvas-wrapper">
-                <canvas id="canvasB"></canvas>
-            </div>
+            <canvas id="canvasB"></canvas>
         </section>
 
-        <section class="demo-block">
-            <div class="demo-label">
-                <span class="tag">C</span>
-                <h2>Círculos que rebotan entre ellos animadamente</h2>
+        <section class="card">
+            <div class="card-header">
+                <span class="badge">C</span>
+                <h2>Rebote entre círculos</h2>
             </div>
-            <div class="canvas-wrapper">
-                <canvas id="canvasC"></canvas>
-            </div>
+            <canvas id="canvasC"></canvas>
         </section>
 
     </main>
-    <p>Creado por: Jesus Nicolas Vite</p>
+
+    <footer class="footer">
+        Creado por: Michell Ostria Martinez - Ing Sistemas Computacionales
+    </footer>
+
+    <!-- Scripts -->
     <script src="./assets/js/main.js"></script>
     <script src="./assets/js/main_colision.js"></script>
     <script src="./assets/js/rebote.js"></script>
